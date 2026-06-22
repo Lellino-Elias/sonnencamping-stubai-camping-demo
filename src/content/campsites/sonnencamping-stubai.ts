@@ -84,7 +84,7 @@ const sonnencampingStubai: CampsiteConfig = {
       {
         title: "10 % Rabatt im Stubay",
         text: "Als Sonnencamping-Gast erhältst du 10 % Rabatt auf den Eintritt ins Erlebnisbad Stubay direkt nebenan.",
-        image: { src: `${IMG}/gallery-aa834b69cb.webp`, alt: "Innenpool im Erlebnisbad Stubay mit Bergblick in Telfes" },
+        image: { src: `${IMG}/gallery-875787abeb.webp`, alt: "Außenpool und Glasfassade des Erlebnisbads Stubay in Telfes im Sommer" },
       },
     ],
   },
